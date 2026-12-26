@@ -18,7 +18,7 @@ install.packages(c("MASS", "survival", "ggplot2", "patchwork", "scales"))
 
 ## Skin cancer application
 
-Two placebo-controlled trials provide an indirect comparison of DFMO and Î²-carotene for preventing new skin tumors. The primary analysis reconstructs participant profiles from Î²-carotene trial summaries. A benchmark uses the observed profiles.
+Two placebo-controlled trials provide an indirect comparison of DFMO and beta-carotene for preventing new skin tumors. The primary analysis reconstructs participant profiles from beta-carotene trial summaries. A benchmark uses the observed profiles.
 
 Run the following commands from the directory containing the three R scripts and `data/`. The analysis loads `jre_stc_sv1.R` automatically.
 
@@ -27,7 +27,7 @@ Rscript skin_stc_sv1.R
 Rscript figures.R
 ```
 
-The analysis writes the manuscript table to `output/paper_table.csv`. The figure script reads the saved model fits and writes three PDFs to `output/`.
+The analysis writes the manuscript table to `output/paper_table.csv` as well as the figures to the same output folder.
 
 ## Simulation study
 
