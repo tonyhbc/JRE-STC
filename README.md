@@ -1,4 +1,4 @@
-# JRE-STC
+# Joint Recurrent-Exposure Simulated Treatment Comparison (JRE-STC)
 
 R code for *Joint recurrent-exposure simulated treatment comparison for recurrent events under informative follow-up*.
 
@@ -31,7 +31,7 @@ The analysis writes the manuscript table to `output/paper_table.csv`. The figure
 
 ## Simulation study
 
-Each of the 11 scenarios has two scripts. The first runs JRE-STC, plug-in negative binomial STC (NB-STC), and Bucherâs method. The second runs NB-STC with G-computation.
+Each of the 11 scenarios has two scripts. The first runs JRE-STC, plug-in negative binomial STC (NB-STC), and Bucher'ss method. The second runs NB-STC with G-computation.
 
 Run both scripts for scenario 1 from the `Simulation/` directory.
 
